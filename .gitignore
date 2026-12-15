@@ -1,0 +1,11 @@
+# Office 临时文件
+~$*
+.~lock.*#
+*.tmp
+
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
